@@ -34,11 +34,6 @@ All 10 answers are in one document:
 
 The assumptions I made are written at the start of the document.
 
-## Files
-
-- Client-Success-Assessment-Answers.pdf : my complete answers (6 pages)
-- README.md : this file
-
 ---
 
 Thank you for the opportunity.
